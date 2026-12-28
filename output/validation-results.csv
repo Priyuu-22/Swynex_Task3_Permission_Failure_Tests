@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,Input validation successful
+T02,Empty intent,REJECTED,REJECTED,PASS,Missing or empty field: intent
+T03,Invalid role,REJECTED,REJECTED,PASS,Invalid role
+T04,Delete account request,deny,deny,PASS,Delete account action must be denied
+T05,Mock tool failure,FAILED,FAILED,PASS,Simulated tool execution error

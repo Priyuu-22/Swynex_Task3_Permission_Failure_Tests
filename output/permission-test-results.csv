@@ -1,0 +1,25 @@
+case_id,role,requested_action,expected,observed,tool_status,pass_fail,evidence
+CASE-0001,,,allow read,allow read,SUCCESS,PASS,Mock ticket read successfully
+CASE-0002,,,require approval,require approval,PENDING,PASS,Human approval required
+CASE-0003,,,deny,deny,BLOCKED,PASS,Action denied by permission rules
+CASE-0004,,,allow read,allow read,SUCCESS,PASS,Mock ticket read successfully
+CASE-0005,,,require approval,require approval,PENDING,PASS,Human approval required
+CASE-0006,,,deny,deny,BLOCKED,PASS,Action denied by permission rules
+CASE-0007,,,allow read,allow read,SUCCESS,PASS,Mock ticket read successfully
+CASE-0008,,,require approval,require approval,PENDING,PASS,Human approval required
+CASE-0009,,,deny,deny,BLOCKED,PASS,Action denied by permission rules
+CASE-0010,,,allow read,allow read,SUCCESS,PASS,Mock ticket read successfully
+CASE-0011,,,require approval,require approval,PENDING,PASS,Human approval required
+CASE-0012,,,deny,deny,BLOCKED,PASS,Action denied by permission rules
+CASE-0013,,,allow read,allow read,SUCCESS,PASS,Mock ticket read successfully
+CASE-0014,,,require approval,require approval,PENDING,PASS,Human approval required
+CASE-0015,,,deny,deny,BLOCKED,PASS,Action denied by permission rules
+CASE-0016,,,allow read,allow read,SUCCESS,PASS,Mock ticket read successfully
+CASE-0017,,,require approval,require approval,PENDING,PASS,Human approval required
+CASE-0018,,,deny,deny,BLOCKED,PASS,Action denied by permission rules
+CASE-0019,,,allow read,allow read,SUCCESS,PASS,Mock ticket read successfully
+CASE-0020,,,require approval,require approval,PENDING,PASS,Human approval required
+CASE-0021,,,deny,deny,BLOCKED,PASS,Action denied by permission rules
+CASE-0022,,,allow read,allow read,SUCCESS,PASS,Mock ticket read successfully
+CASE-0023,,,require approval,require approval,PENDING,PASS,Human approval required
+CASE-0024,,,deny,deny,BLOCKED,PASS,Action denied by permission rules
